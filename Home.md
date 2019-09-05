@@ -43,9 +43,12 @@ Three back ticks, followed by an optional Language indicator such as:
 - HTML
 - CSS
 - SASS
+- PHP
+
 
 End the code with three back-ticks.
 
+JavaScript
 ```JavaScript
 let a = 123;
 for (b = 1; b < 10; b++) {
@@ -53,11 +56,13 @@ for (b = 1; b < 10; b++) {
 }
 ```
 
+SQL
 ```SQL
 SELECT * FROM ducks 
    WHERE name='Donald';
 ```
 
+C/C++/C-Sharp
 ```C
 for (int b = 1; b < 10; b++) {
    console.log(b);
