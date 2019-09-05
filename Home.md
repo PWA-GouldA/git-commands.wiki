@@ -34,6 +34,18 @@ This is **BOLD** text. Now _ITALICS_. _**Bold and Italics**_.
 
 ## Block of Code
 
+Three back ticks, followed by an optional Language indicator such as:
+- JavaScript
+- Python
+- C
+- Java
+- SQL
+- HTML
+- CSS
+- SASS
+
+End the code with three back-ticks.
+
 ```JavaScript
 let a = 123;
 for (b = 1; b < 10; b++) {
@@ -41,5 +53,15 @@ for (b = 1; b < 10; b++) {
 }
 ```
 
+```SQL
+SELECT * FROM ducks 
+   WHERE name='Donald';
+```
+
+```C
+for (int b = 1; b < 10; b++) {
+   console.log(b);
+}
+```
 Inline code is done using single back-ticks, for example `let`.
 
