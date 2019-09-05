@@ -34,10 +34,12 @@ This is **BOLD** text. Now _ITALICS_. _**Bold and Italics**_.
 
 ## Block of Code
 
-`
+```JavaScript
 let a = 123;
 for (b = 1; b < 10; b++) {
    console.log(b);
 }
-`
+```
+
+Inline code is done using single back-ticks, for example `let`.
 
