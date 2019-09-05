@@ -2,7 +2,14 @@
 
 This is just a demonstration. Please see the ReadMe.md file.
 
-# Sample MarkDown
+## Markdown Help and Cheat Sheets
+
+- [Markdown Guide](https://www.markdownguide.org)
+- [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Markdown - from the 'inventor'](https://daringfireball.net/projects/markdown/)
+
+
+# Heading 1
 
 ## Heading 2
 
